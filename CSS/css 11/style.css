@@ -1,0 +1,281 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f3f4f8;
+    font-family: Arial, sans-serif;
+}
+
+a{
+    color: #fff;
+    text-decoration: none;
+}
+
+header{
+    background-color: #17152c;
+    color: #fff;
+    padding: 20px;
+     background-color: #17152c;
+
+    display: flex;
+    
+}
+header .anc{
+    display: flex;
+    gap: 25px;
+    justify-content: right;
+    align-items: center;
+    position: absolute;
+    right: 10px;
+    top: 20px;
+     background-color: #17152c;
+}
+.anc a{
+    transition: 0.3s;
+}
+main{
+    background-color: #9050f5;
+    color: #fff;
+    padding: 150px 380px;
+    text-align: center;
+}
+main h1{
+    color: #fff;
+}
+main p{
+    color: #fff;
+}
+.anc a:hover{
+    border-bottom: 2px solid #8251d5;
+}
+
+.btn{
+    color: #392b91;
+    background-color: #ffffff85;
+    padding: 13px 17px;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    font-size: 16px;
+    transition: 0.3s ease-in;
+}
+.btn:hover{
+   transform: translateY(-15px);
+   background-color: #fff;
+}
+header div h2{
+     background-color: #17152c;
+}
+
+
+div{
+    
+    padding: 20px;
+    text-align: center;
+    margin: 12px;
+}
+
+.fl{
+    display: flex;
+
+}
+.box{
+    width: 100%;
+    height: 270px;
+    color: black;
+    background-color: #f1f1f1;
+    border: 1px solid black;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.box:hover{
+    transform: translateY(-10px);
+}
+
+
+.box p{
+    margin-top: 80px;
+    color: #17152c;
+}
+
+.lex{
+    display: flex;
+        justify-content: center;
+}
+
+
+
+
+.lex{
+    display: flex;
+    gap: 10px;
+    padding: 25px;
+}
+
+.box1 {
+    width: 160px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    transition: 0.3s;
+}
+.box1:hover{
+    transform: translateY(-20px);
+}
+
+.box1:first-child {
+    background: #eee9ff;
+    
+}
+
+
+.box1:nth-child(2) {
+    background: white;
+}
+
+
+.box1:nth-child(3) {
+    background: #d9fbe5;
+}
+
+
+.box1:last-child {
+    background: #fbe6f1;
+}
+
+
+.box1:hover{
+    transform: scale(15px);
+}
+
+
+
+
+
+span{
+   color: #8251d5;
+}
+
+.sp{
+    color: #392b91;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+.container p {
+    color: gray;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    height: 200px;
+    background: linear-gradient(120deg, #9050f5, #392b91);
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.hover-text {
+    display: none;
+}
+
+
+
+.card:hover {
+    background: #1e1938;
+}
+
+.card:hover > span:first-child {
+    display: none;
+}
+
+.card:hover .hover-text {
+    display: block;
+}
+
+
+
+.cont {
+    text-align: center;
+    margin-top: 80px;
+}
+
+h1 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+p {
+    color: gray;
+    margin-bottom: 65px;
+}
+
+.tooltip {
+    position: relative;
+    background: #241b46;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+
+.tooltip::after {
+    content: "I am a CSS tooltip!";
+    position: absolute;
+
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: #8251d5;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 7px;
+
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+
+.tooltip:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+input{
+    margin: 10px;
+    padding: 15px 18px;
+    font-size: 17px;
+}
