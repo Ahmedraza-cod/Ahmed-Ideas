@@ -1,0 +1,324 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+body {
+    background-color: #F7F0E6;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: #F7F0E6;
+    padding: 25px 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgb(184, 184, 184);
+}
+
+.ha {
+    display: flex;
+    gap: 35px;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.hs {
+    
+    
+}
+.anc:hover{
+    border-bottom: 2px solid gray;
+}
+
+.anc1 {
+    background-color: #1D2B1F;
+    padding: 14px 20px;
+    border-radius: 26px;
+    color: #fff;
+}
+.anc1:hover{
+    background-color: #c4f04e;
+}
+.h1 {
+    font-size: 84px;
+    color: #212B1D;
+    font-weight: 200;
+}
+
+.hero1 {
+    color: black;
+}
+
+.hero {
+    margin: 40px;
+    display: grid;
+    grid-template-columns: 60% 40%;
+    margin-bottom: 45px;
+
+}
+
+.hero1 p {
+    font-size: 16px;
+    margin-right: 240px;
+}
+
+::selection {
+    background-color: #c4f04e;
+    color: #1b2b1b;
+}
+
+.btn1,
+.btn2 {
+    padding: 10px 24px;
+    color: black;
+    border-radius: 40px;
+    border: 1px solid transparent;
+
+    box-shadow: 3px 4px 0px #252b20;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.btn1 {
+    background-color: greenyellow;
+}
+
+.btn2 {
+    background-color: #fff;
+
+}
+
+.btn1:hover {
+    transform: translateY(6px);
+}
+
+.btn2:hover {
+    transform: translateY(6px);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 62.44% 37.54%;
+    grid-template-rows: 150px 80px 500px;
+}
+
+.g1 {
+    background-color: #263f29;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+.g2,
+.g3,
+.g4,
+.g5,
+.g6 {
+    background-color: #263f29;
+    border-collapse: collapse;
+    border: 1px solid greenyellow;
+
+}
+
+.g2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.g3 {
+    display: flex;
+    color: #fff;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.g4 {
+    color: #fff;
+    justify-items: center;
+    align-content: center;
+
+}
+
+.h11 {
+    font-size: 80px;
+    color: #fff;
+    font-weight: 200;
+}
+
+.g5 img {
+    width: 600px;
+    height: 450px;
+    display: flex;
+    justify-self: center;
+}
+
+.g5 {
+    padding: 30px;
+
+}
+
+.h2 {
+    font-size: 50px;
+}
+
+.g6 {
+    color: #fff;
+    padding: 20px;
+    align-content: center;
+}
+
+
+
+
+
+.whg {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.2fr;
+    grid-template-rows: 175px 175px 125px 175px 500px 125px;
+}
+
+.wg1,
+.wg2,
+.wg3,
+.wg4,
+.wg5,
+.wg6 .wg7,
+.wg8,
+.wg9,
+.wg10,
+.wg11,
+.wg12,
+.wg13,
+.wg14,
+.wg15,
+.wg16,
+.wg17,
+.wg18 {
+    border: 1px solid #ccc;
+}
+
+.wg1 {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #ccc;
+}
+
+.wg2,
+.wg3 {
+    padding: 30px 45px;
+    border: 1px solid #ccc;
+}
+
+.wg4,
+.wg5,
+.wg6 {
+    padding: 30px;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+}
+
+.wg7 {
+    grid-column: 1 / 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wg8 {
+    display: flex;
+    align-items: end;
+}
+
+.wg9 {
+    grid-column: 1 / 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.wg9 {
+    background: #f6f0e5;
+    padding: 40px 24px;
+    font-family: "Fraunces", Georgia, serif;
+    color: #14261e;
+}
+
+.wg9 ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    max-width: 700px;
+}
+
+.wg9 li {
+    border-bottom: 1px solid #cbc6b8;
+}
+
+.wg9 a {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 20px 0;
+    color: inherit;
+    text-decoration: none;
+}
+
+.wg9 .num {
+    font-size: 11px;
+    width: 18px;
+}
+
+.wg9 .title {
+    flex: 1;
+    font-size: 21px;
+    font-weight: 300;
+}
+.wg10{
+display: flex;
+flex-direction: column;
+align-items: start;
+justify-content: center;
+padding: 10px;
+}
+.anc3{
+    font-size: 20px;
+}
+.wg11{
+    grid-column: 1/3;
+    display: flex;
+    align-items: center;
+    background-color: #1b2b1b;
+    
+}.wg11 h1{
+    color: #fff;
+}
+.wg12{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1b2b1b;
+}
+.anc5:hover{
+    
+    font-size: 24px;
+}
