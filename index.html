@@ -18,24 +18,29 @@
             text-decoration: none;
         }
 
-        header h1 {
+        header h1{
             text-align: center;
         }
-
-        header nav {
-            text-align: center;
-            gap: 20px;
+        .anc{
+            display: flex;
+            justify-content: center;
+            gap: 75px;
+           
         }
 
-        header nav a {
-            font-size: 19px;
-            padding: 7px;
-            border-radius: 10px;
+        .anc a:hover{
+            background-color: #7a2ffc;
+            box-shadow: 0 1px 25px rgb(169, 120, 255);
+            transform: translateY(-10px);
+            transform: scale(1.1);
         }
-
-        header nav a:hover {
-            background-color: #7c3aed;
-            box-shadow: 0 0 80px #5e02ff;
+        .anc a{
+             background-color: #5d00ff;
+             padding: 12px 26px;
+             font-size: 16px;
+             font-weight: 700;
+             border-radius: 20px;
+             transition: 0.3s ease;
         }
 
         .hr {
@@ -51,14 +56,7 @@
             border-left: 4px solid #5d00ff;
         }
 
-        .anc {
-            background-color: #0a91ff;
-            padding: 7px 9px;
-            border-radius: 8px;
-            font-weight: 600;
-        }
-
-
+       
         img {
             width: 150px;
             height: 150px;
@@ -105,13 +103,7 @@
             font-size: 18px;
         }
 
-        .menu {
-            position: relative;
-            display: flex;
-            flex-direction: row-reverse;
-            align-items: center;
-            color: #ffffff;
-        }
+    
 
         .item,
         button {
@@ -123,53 +115,13 @@
             transform: translateX(-50%);
         }
 
-        .main-btn {
-            width: 55px;
-            height: 55px;
-            background: #873cff;
-            color: white;
-            font-size: 25px;
-            z-index: 2;
-            justify-content: center;
-        }
+        
+      
 
-        .item {
-            position: absolute;
-            width: 40px;
-            height: 40px;
-            background: #a65aff;
-            color: white;
-            font-size: 18px;
-            text-align: center;
+     
 
-            opacity: 0;
-            transform: translateY(0) scale(0);
-
-            transition: 0.4s ease;
-        }
-
-        .menu.active .item {
-            opacity: 1;
-            transform: translateX(-70px) scale(1);
-        }
-
-        .menu.active .item:nth-child(1) {
-            transform: translateX(-250px);
-        }
-
-        .menu.active .item:nth-child(2) {
-            transform: translateX(-185px);
-        }
-
-        .menu.active .item:nth-child(3) {
-            transform: translateX(-120px);
-        }
-
-        a span {
-            font-size: 24px;
-            color: #1A1A2E;
-
-        }
+    
+        
     </style>
 </head>
 
@@ -178,13 +130,10 @@
     <header>
         <h1>AHMED IDEAS</h1>
         <br><br>
-        <div class="menu">
-            <a href="" class="item"><span><i class="fa-solid fa-house"></i>
-                </span></a>
-            <a href="#br" class="item"><span><i class="fa-solid fa-circle-info"></i></span></a>
-            <a href="" class="item"><span><i class="fa-solid fa-user"></i></span></a>
-
-            <button class="main-btn" id="toggle">✥</button>
+        <div class="anc">
+            <a  href="">Home</a>
+            <a href="">Assigment</a>
+            <a href="">A Code</a>
         </div>
     </header><br><br>
 

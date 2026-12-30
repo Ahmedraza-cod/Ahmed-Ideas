@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Globe | News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   
+    
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                onclick="document.querySelector('.navigation').classList.toggle('show')">
+                ☰
+            </button>
+
+            <a href="#" class="logo">The Daily Globe</a>
+
+            <div class="header-buttons">
+                <button class="search-btn">⌕ Search</button>
+                <a href="#" class="subscribe-btn">Subscribe</a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="container nav-content">
+            <a href="#">Home</a>
+            <a href="#">Politics</a>
+            <a href="#">World</a>
+            <a href="#">Business</a>
+            <a href="#">Technology</a>
+            <a href="#">Science</a>
+            <a href="#">Sports</a>
+            <a href="#">Culture</a>
+            <a href="#">Opinion</a>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- Breaking News -->
+        <section class="breaking-news">
+            <span>BREAKING NEWS</span>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, libero.</p>
+        </section>
+
+        <!-- Main News -->
+        <section class="main-news">
+
+            <article class="featured-news">
+                <div class="featured-image">
+                    <img src="images/main-news.jpg" alt="City skyline">
+                </div>
+
+                <div class="featured-content">
+                    <span class="category">TOP STORY</span>
+
+                    <h1>How Modern Cities Are Changing The Future Of Our World</h1>
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Quisquam, voluptatibus. Modern cities are developing
+                        rapidly and creating new opportunities for people.
+                        Discover the latest changes shaping our future.
+                    </p>
+
+                    <span class="author">By James Anderson · 5 hours ago</span>
+                </div>
+            </article>
+
+            
+            <aside class="top-stories">
+
+                <h2>Top Stories</h2>
+
+                <article class="small-story">
+                    <span class="category">POLITICS</span>
+                    <h3>Leaders Discuss New Plans For Economic Development</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </article>
+
+                <article class="small-story">
+                    <span class="category">BUSINESS</span>
+                    <h3>Global Markets Show Signs Of New Growth</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </article>
+
+                <article class="small-story">
+                    <span class="category">WORLD</span>
+                    <h3>Important International Events To Watch This Week</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </article>
+
+            </aside>
+
+        </section>
+
+        
+        <section class="news-section">
+
+            <div class="section-heading">
+                <h2>Latest News</h2>
+                <a href="#">View All News →</a>
+            </div>
+
+            <div class="news-grid">
+
+                <article class="news-card">
+                    <img src="images/city.jpg" alt="City buildings">
+
+                    <div class="card-content">
+                        <span class="category">LOCAL NEWS</span>
+                        <h3>Communities Work Together To Build A Better Future</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Quisquam, voluptatibus.
+                        </p>
+                        <span class="author">By Sarah Miller</span>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <img src="images/technology.jpg" alt="Technology">
+
+                    <div class="card-content">
+                        <span class="category">TECHNOLOGY</span>
+                        <h3>New Technology Is Transforming Everyday Life</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Quisquam, voluptatibus.
+                        </p>
+                        <span class="author">By David Wilson</span>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <img src="images/sports.jpg" alt="Sports">
+
+                    <div class="card-content">
+                        <span class="category">SPORTS</span>
+                        <h3>Young Athletes Prepare For The Biggest Competition</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Quisquam, voluptatibus.
+                        </p>
+                        <span class="author">By Michael Brown</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section class="featured-section">
+
+            <div class="section-heading">
+                <h2>More From The Globe</h2>
+                <a href="#">Explore More →</a>
+            </div>
+
+            <div class="more-grid">
+
+                <article class="more-card">
+                    <img src="images/community.jpg" alt="Community">
+
+                    <div>
+                        <span class="category">COMMUNITY</span>
+                        <h3>People And Communities Making A Difference</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Voluptate, eveniet. Lorem ipsum dolor sit
+                            amet consectetur adipisicing elit.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="more-card text-card">
+                    <span class="category">OPINION</span>
+                    <h3>Why Education Remains One Of The Most Important Investments</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing
+                        elit. Voluptate, eveniet. Lorem ipsum dolor sit
+                        amet consectetur adipisicing elit.
+                    </p>
+                    <span class="author">By Robert Taylor</span>
+                </article>
+
+            </div>
+        </section>
+
+       
+        <section class="newsletter">
+
+            <div>
+                <span class="category">THE DAILY GLOBE</span>
+                <h2>Stay Informed. Stay Connected.</h2>
+                <p>
+                    Get the latest stories, updates and important news
+                    delivered straight to your inbox.
+                </p>
+            </div>
+
+            <form>
+                <input type="email" placeholder="Enter your email address">
+                <button type="button">Sign Up</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <h2>The Daily Globe</h2>
+                <p>
+                    Independent journalism bringing you the stories
+                    that matter.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="#">News</a>
+                <a href="#">Politics</a>
+                <a href="#">Business</a>
+                <a href="#">Sports</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>About Us</h3>
+                <a href="#">Our Company</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 The Daily Globe. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
